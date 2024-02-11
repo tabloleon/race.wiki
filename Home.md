@@ -1,2 +1,3 @@
 Welcome to the race wiki!
-Гонки на тачках.
+ Гонки на тачках.
+ 
